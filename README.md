@@ -136,3 +136,4 @@ docker run -d -p 3001:3001 mcp-blanko
 ## License
 
 MIT
+# solving-math-tasks-MCP
